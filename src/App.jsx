@@ -2,7 +2,7 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import LoginPage from "./pages/LoginPage";
 import SignupPage from "./pages/SignupPage";
 import DashboardPage from "./pages/DashboardPage";
-import UploadPage from "./pages/UploadPage";
+import UploadPage from "./components/UploadDialog";
 
 export default function App() {
   return (
